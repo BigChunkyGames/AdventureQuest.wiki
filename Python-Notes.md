@@ -8,17 +8,17 @@ Value - what a key points to
 
 Lists: data type like arrays in java except they can change length
 
-listName = ["pangolin", "cassowary", "sloth", ];
-listName[0] //return first index
-listName.index("input") //return index containing input (int, string, etc)
-len(listName) //returns length
-listName.append("add") //add to end of list
-listName.remove("string") //remove that value
-listName.insert(1, "content") //add "content" to index 1, push all higher indexes up one index
-listName[0:2] //return split list of first and second item.
+-listName = ["pangolin", "cassowary", "sloth", ];
+-listName[0] //return first index
+-listName.index("input") //return index containing input (int, string, etc)
+-len(listName) //returns length
+-listName.append("add") //add to end of list
+-listName.remove("string") //remove that value
+-listName.insert(1, "content") //add "content" to index 1, push all higher indexes up one index
+-listName[0:2] //return split list of first and second item.
 	from the first index (0) and end before 3rd index (2) creating a list of indexes 1 and 2
-for i in listName: //enhanced for loop
-listName.sort() //sorts the fucking list
+-for i in listName: //enhanced for loop
+-listName.sort() //sorts the fucking list
 
 Dictonary: holds keys to values, like a group of variables
 
@@ -37,23 +37,5 @@ Strings: array of chars
 
 stringName[:3] //return first 3 chars from string
 stringName[2:4] //return 3rd char to 4th char
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
