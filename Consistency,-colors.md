@@ -2,7 +2,7 @@
   * White - default text (common)
   * Red - damage, health loss, danger, (epic)
   * Green - health gain, allies
-  * Yellow - things in 'single quotes', choices, clues
+  * Yellow - things in 'single quotes', choices, clues, xp
   * Blue - place,  (rare)
   * Magenta - (legendary)
   * Cyan - Clue, quest item, quest place, quest things
