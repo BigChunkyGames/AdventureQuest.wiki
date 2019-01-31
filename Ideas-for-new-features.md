@@ -1,1 +1,0 @@
-nice popup dialog: https://python-prompt-toolkit.readthedocs.io/en/master/pages/dialogs.html
