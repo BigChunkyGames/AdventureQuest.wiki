@@ -1,3 +1,7 @@
+This is outdated now since each of these values are scaled differently using player.scale() 
+
+
+
 To start finding out what values are best, lets just make most things scale like 10 * 2^level for now.
 Ctrl-f '# SCALING' in the code to find these values
 level is the level of the player
